@@ -1,0 +1,105 @@
+1) const pais = "Brasil";
+const estado = "Pernambuco";
+let populacao = 9000.8;
+let estafrio = false;
+let mente = null;
+
+console.log(`No país ${pais} eu moro no Estado de ${estado} onde tem mais de ${populacao} milhões de habitantes.`);
+
+2) const idade = 30;
+const idade2 = "30";
+
+console.log(idade - 10);
+console.log(idade === idade2);
+console.log(idade !== 10);
+
+3) const produto = "jaca";
+const preco = 7.8;
+
+console.log(produto.toUpperCase());
+console.log(`A ${produto} custa $${preco.toFixed(2)}!`);
+
+4) const velocidade = 90;
+
+if (velocidade >= 90){
+    console.log("Multado!");
+}else {
+    console.log("Siga normalmente!");
+}
+
+let fruta = "Uva";
+switch (fruta) {
+    case "Uva": console.log("Roxo"); break;
+    case "Limão": console.log("Verde"); break;
+}
+
+5) for (let i = 5; i >= 1; i--){
+    console.log(`Lançamento do livro em ${i}...`);
+}
+
+let energia = 0;
+while (energia < 2) {
+    energia++;
+    console.log("Carregando...");
+}
+
+6) function receber(nome = "Visitantes") {
+    return `Olá, ${receber}!`;
+}
+
+const dobrarEner = (valor) => valor * 2;
+
+console.log(receber("Gabi"));
+console.log(dobrarEnergia(50));
+
+7) const precos = [100, 200, 300, 400];
+
+const desconto = precos.map(p => p * 0.9);
+const caros = precos.filter(p => p > 200);
+console.log(desconto, caros);
+
+8) const filme = {
+    titulo: "A Empregada",
+    ano: 2026,
+    diretor: "Paul Feig"
+};
+
+const { titulo, diretor } = filme;
+console.log(`${titulo} foi dirigido por ${diretor}.`);
+
+9) 
+
+10) try {
+    let resultado = 10 / sla;
+} catch (erro) {
+    console.log("Algo deu errado: " + erro.message);
+}
+
+11) const payload = { id: 1, nome: "João" };
+const texto = JSON.stringify(payload);
+const obj = JSON.parse(texto);
+
+console.log(texto);
+console.log(obj.nome);
+
+12) function esperar(ms) {
+  return new Promise(resolve => setTimeout(resolve, ms));
+}
+
+async function fluxo() {
+  console.log("Começou");
+  await esperar(500);
+  console.log("Depois de 0.5s");
+}
+
+fluxo();
+
+13) <button id="btn">Clique</button>
+<p id="msg"></p>
+
+const btn = document.querySelector("#btn");
+const msg = document.querySelector("#msg");
+
+btn.addEventListener("click", () => {
+  msg.textContent = "Você clicou!";
+});
